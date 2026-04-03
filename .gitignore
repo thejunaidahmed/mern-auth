@@ -1,0 +1,19 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# MacOS system files
+.DS_Store
+
+# Frontend build folders (React/Vite/Next)
+frontend/build/
+frontend/dist/
+
+# Backend build folders (if you compile backend)
+backend/build/
+backend/dist/
